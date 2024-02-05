@@ -28,3 +28,7 @@ URL with the example VideoID would look something like this:
 ### Help
 
 `/stream help` Use this command to see all commands ingame and have a short explanation with them.
+
+## Permissions
+
+Temp
