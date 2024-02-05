@@ -9,8 +9,8 @@ To create your own file hook, create a new file in the `hooks` directory. The Fi
 ## Types
 
 Currently there are two types to choose from:
-* TIKTOKLIVE
-* YOUTUBELIVE
+* [TIKTOKLIVE](https://github.com/DeveloperMxrlin/StreamInteraction/wiki/Setting-up-file-hooks#creating-a-tiktok-livestream-hook)
+* [YOUTUBELIVE](https://github.com/DeveloperMxrlin/StreamInteraction/wiki/Setting-up-file-hooks#creating-a-youtube-livestream-hook)
 
 After successfully creating the file, you will need to specify the type of the hook.
 
