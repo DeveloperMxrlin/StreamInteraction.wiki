@@ -28,6 +28,18 @@ In there, the next key will be irrelevant so you can call it any way you like. I
 
 Now, after opening the `events` section and your own section, specify a _type_ and _listener_. A _type_ is the type of the event it will listen for. Learn more in the [next section](https://github.com/DeveloperMxrlin/StreamInteraction/wiki/Setting-up-file-hooks#event-types). The _listener_ key contains a string list, with commands. Learn more about that here.
 
+It could look something like this:
+
+```
+events:
+  irrelevant:
+    type: COMMENT
+    listener:
+    - 'send @a chat &6%user% chatted: %text%'
+```
+
+This would listen for the event type **COMMENT**, and when it is triggered, trigger the actions specified in the _listener_ key. In this example it would send everyone in the minecraft server via the chat the message _"%user% chatted: %text"_
+
 ### Event Types
 
 The following list is structured like this: **EVENT NAME**, _Placeholders_, Description
@@ -49,6 +61,20 @@ The following list is structured like this: **EVENT NAME**, _Placeholders_, Desc
 * **EMOTE**, _%user%_, Event is triggered when a subscriber sends an emote (sticker).
 * **JOIN**, _%user%; %users%_, Event is triggered when a user joins the livestream.
 * **LIKE**, _%user%; %likes%; %total_likes%_, Event is triggered when a user likes the livestream. (May not always be triggered when many people like)
+
+### Finished TikTok Livestream Hook
+
+A finished TikTok Livestream hook, that awaits comments from a livestream and prints them into the minecraft server chat could look something like this:
+
+```
+type: TIKTOKLIVE
+username: DeveloperMxrlin
+events:
+  onemoji:
+    type: COMMENT
+    listener:
+    - 'send @a chat &6%user% chatted: %text%'
+```
 
 ## Creating a YouTube Livestream Hook
 
