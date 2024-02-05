@@ -26,7 +26,7 @@ username: DeveloperMxrlin
 Now you need to create events, the hook will listen for. To do such, first create a new section called `events`.
 In there, the next key will be irrelevant so you can call it any way you like. It is suggested to chose a appropiate key name to keep overview.
 
-Now, after opening the `events` section and your own section, specify a _type_ and _listener_. A _type_ is the type of the event it will listen for. Learn more in the next section. The _listener_ key contains a string list, with commands. Learn more about that here.
+Now, after opening the `events` section and your own section, specify a _type_ and _listener_. A _type_ is the type of the event it will listen for. Learn more in the [next section](https://github.com/DeveloperMxrlin/StreamInteraction/wiki/Setting-up-file-hooks#event-types). The _listener_ key contains a string list, with commands. Learn more about that here.
 
 ### Event Types
 
@@ -49,3 +49,7 @@ The following list is structured like this: **EVENT NAME**, _Placeholders_, Desc
 * **EMOTE**, _%user%_, Event is triggered when a subscriber sends an emote (sticker).
 * **JOIN**, _%user%; %users%_, Event is triggered when a user joins the livestream.
 * **LIKE**, _%user%; %likes%; %total_likes%_, Event is triggered when a user likes the livestream. (May not always be triggered when many people like)
+
+## Creating a YouTube Livestream Hook
+
+Temp
