@@ -1,5 +1,3 @@
-# Ingame
-
 To be able to use the plugin ingame, make sure to have installed the plugin. If you are not sure how to do that, consider following the tutorial [here](https://github.com/DeveloperMxrlin/StreamInteraction/wiki/Installing) on our wiki.
 
 After successfully installing the plugin, you should already be able to execute the command `/streaminteraction`.
@@ -22,3 +20,11 @@ URL with the example VideoID would look something like this:
 ### Disconnect
 
 `/stream disconnect <file>` Use this command to disconnect from a livestream. Condition is to be connected to this live stream with the hook specified at _<file\>_. 
+
+### List
+
+`/stream list <file/hook>` Use this command to see a list of available hook files when setting _file_ as parameter, or to see a list of running live stream hooks when using _hook_ as a parameter.
+
+### Help
+
+`/stream help` Use this command to see all commands ingame and have a short explanation with them.
