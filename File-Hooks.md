@@ -26,7 +26,7 @@ username: DeveloperMxrlin
 Now you need to create events, the hook will listen for. To do such, first create a new section called `events`.
 In there, the next key will be irrelevant so you can call it any way you like. It is suggested to chose a appropiate key name to keep overview.
 
-Now, after opening the `events` section and your own section, specify a _type_ and _listener_. A _type_ is the type of the event it will listen for. Learn more in the [next section](https://github.com/DeveloperMxrlin/StreamInteraction/wiki/Setting-up-file-hooks#event-types). The _listener_ key contains a string list, with commands. Learn more about that [here](https://github.com/DeveloperMxrlin/StreamInteraction/wiki/Minecraft-Commands).
+Now, after opening the `events` section and your own section, specify a _type_ and _listener_. A _type_ is the type of the event it will listen for. Learn more in the [next section](https://github.com/DeveloperMxrlin/StreamInteraction/wiki/File-Hooks#event-types). The _listener_ key contains a string list, with commands. Learn more about that [here](https://github.com/DeveloperMxrlin/StreamInteraction/wiki/Minecraft-Commands).
 
 It could look something like this:
 
@@ -88,7 +88,7 @@ videoID: jfKfPfyJRdk
 Now you need to create events, the hook will listen for. To do such, first create a new section called `events`.
 In there, the next key will be irrelevant so you can call it any way you like. It is suggested to chose a appropiate key name to keep overview.
 
-Now, after opening the `events` section and your own section, specify a _type_ and _listener_. A _type_ is the type of the event it will listen for. Learn more in the [next section](https://github.com/DeveloperMxrlin/StreamInteraction/wiki/Setting-up-file-hooks#event-types). The _listener_ key contains a string list, with commands. Learn more about that [here](https://github.com/DeveloperMxrlin/StreamInteraction/wiki/Minecraft-Commands).
+Now, after opening the `events` section and your own section, specify a _type_ and _listener_. A _type_ is the type of the event it will listen for. Learn more in the [next section](https://github.com/DeveloperMxrlin/StreamInteraction/wiki/File-Hooks#event-types-1). The _listener_ key contains a string list, with commands. Learn more about that [here](https://github.com/DeveloperMxrlin/StreamInteraction/wiki/Minecraft-Commands).
 
 It could look something like this:
 
@@ -107,30 +107,19 @@ This would listen for the event type **COMMENT**, and when it is triggered, it t
 The following list is structured like this: **EVENT NAME**, _Placeholders_, Description
 
 * **RECONNECTING**, _none_, Event is triggered when the hook tries to reconnect to the livestream.
-* **ERROR**, _%error_message%_, Event is triggered when there is an error trying to connect to the livestream.
-* **CONNECTED**, _none_, Event is triggered when the hook successfully connects to the livestream.
-* **DISCONNECTED**, _%reason%_, Event is triggered when the hook disconnected from the livestream. 
-* **COMMENT**, _%user%; %text%_, Event is triggered when a user comments on a livestream.
-* **ROOMINFO**, _%id%; %host%; %title%; %likes%; %viewer%_, Event is triggered when the RoomInfo got updated such as likes, viewers, ranking...
-* **GIFT**, _%user%; %gift%; %combo%_, Event is triggered when user sends gifts
-* **SUBSCRIBE**, _%user%_, Event is triggered when the user subscribes.
-* **FOLLOW**, _%user%_, Event is triggered when the user follows.
-* **LIVEENDED**, _none_, Event is triggered when the livestream ended.
-* **LIVEUNPAUSED**, _none_, Event is triggered when the livestream is unpaused.
-* **LIVEPAUSED**, _none_, Event is triggered when the livestream is paused.
-* **QUESTION**, _%user%; %question%; %questionid%_, Event is triggered when someone asks a question.
-* **SHARE**, _%user%; %shares%_, Event is triggered when a user shares the livestream.
-* **EMOTE**, _%user%_, Event is triggered when a subscriber sends an emote (sticker).
-* **JOIN**, _%user%; %users%_, Event is triggered when a user joins the livestream.
-* **LIKE**, _%user%; %likes%; %total_likes%_, Event is triggered when a user likes the livestream. (May not always be triggered when many people like)
+* **CONNECT**, _%start%_, Event is triggered when the hook connects to the livestream.
+* **DISCONNECT**, _none_, Event is triggered when the hook disconnects from the livestream.
+* **CHAT**, _%username%_, Event is triggered when a user chats.
+* **SUPERCHAT**, _%username%_, Event is triggered when a user uses the super chat. (Donate)
+* **NEWMEMBER**, _%username%_, Event is triggered when there is a new member.
 
-### Finished TikTok Livestream Hook
+### Finished YouTube Livestream Hook
 
-A finished TikTok Livestream hook, that awaits comments from a livestream and prints them into the minecraft server chat could look something like this:
+A finished YouTube Livestream hook, that awaits comments from a livestream and prints them into the minecraft server chat could look something like this:
 
 ```
 type: TIKTOKLIVE
-username: DeveloperMxrlin
+videoID: jfKfPfyJRdk
 events:
   onemoji:
     type: COMMENT
