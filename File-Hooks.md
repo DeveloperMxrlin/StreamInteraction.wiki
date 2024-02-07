@@ -85,6 +85,12 @@ type: YOUTUBELIVE
 videoID: jfKfPfyJRdk
 ```
 
+Next you need to specify, in which time intervals the chat will update. The number is specified in ticks. 20 Ticks are equal to one second in minecraft. Learn more [here](https://minecraft.fandom.com/wiki/Tick).
+
+```
+fetch: 5
+```
+
 Now you need to create events, the hook will listen for. To do such, first create a new section called `events`.
 In there, the next key will be irrelevant so you can call it any way you like. It is suggested to chose a appropiate key name to keep overview.
 
@@ -95,9 +101,9 @@ It could look something like this:
 ```
 events:
   irrelevant:
-    type: COMMENT
+    type: "CHAT"
     listener:
-    - 'send @a chat &6%user% chatted: %text%'
+      - "send @a chat &6%user% chatted: %text%"
 ```
 
 This would listen for the event type **COMMENT**, and when it is triggered, it triggers the actions specified in the _listener_ key. In this example it would send everyone in the minecraft server via the chat the message _"%user% chatted: %text"_. Learn more about how the minecraft commands work [here](https://github.com/DeveloperMxrlin/StreamInteraction/wiki/Minecraft-Commands).
@@ -109,8 +115,8 @@ The following list is structured like this: **EVENT NAME**, _Placeholders_, Desc
 * **RECONNECTING**, _none_, Event is triggered when the hook tries to reconnect to the livestream.
 * **CONNECT**, _%start%_, Event is triggered when the hook connects to the livestream.
 * **DISCONNECT**, _none_, Event is triggered when the hook disconnects from the livestream.
-* **CHAT**, _%username%_, Event is triggered when a user chats.
-* **SUPERCHAT**, _%username%_, Event is triggered when a user uses the super chat. (Donate)
+* **CHAT**, _%username%, %text%_, Event is triggered when a user chats.
+* **SUPERCHAT**, _%username%, %text%_, Event is triggered when a user uses the super chat. (Donate)
 * **NEWMEMBER**, _%username%_, Event is triggered when there is a new member.
 
 ### Finished YouTube Livestream Hook
@@ -118,13 +124,14 @@ The following list is structured like this: **EVENT NAME**, _Placeholders_, Desc
 A finished YouTube Livestream hook, that awaits comments from a livestream and prints them into the minecraft server chat could look something like this:
 
 ```
-type: TIKTOKLIVE
-videoID: jfKfPfyJRdk
+type: YOUTUBELIVE
+videoId: jfKfPfyJRdk
+fetch: 5
 events:
-  onemoji:
-    type: COMMENT
+  onchat:
+    type: "CHAT"
     listener:
-    - 'send @a chat &6%user% chatted: %text%'
+      - "send @a chat &6%user% chatted: %text%"
 ```
 
 
