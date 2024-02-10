@@ -88,7 +88,7 @@ videoID: jfKfPfyJRdk
 Next you need to specify, in which time intervals the chat will update. The number is specified in ticks. 20 Ticks are equal to one second in minecraft. Learn more [here](https://minecraft.fandom.com/wiki/Tick).
 
 ```
-fetch: 5
+update: 5
 ```
 
 Now you need to create events, the hook will listen for. To do such, first create a new section called `events`.
@@ -126,9 +126,9 @@ A finished YouTube Livestream hook, that awaits comments from a livestream and p
 ```
 type: YOUTUBELIVE
 videoId: jfKfPfyJRdk
-fetch: 5
+update: 5
 events:
-  onchat:
+  irrelevant:
     type: "CHAT"
     listener:
       - "send @a chat &6%user% chatted: %text%"
@@ -139,4 +139,4 @@ events:
 
 To be able to use your own file hooks, join your minecraft server that has [installed](https://github.com/DeveloperMxrlin/StreamInteraction/wiki/Installing) the plugin.
 
-Then execute the command `/streaminteraction connect <live> [identifier]`. To learn more about the ingame commands work, click [here](https://github.com/DeveloperMxrlin/StreamInteraction/wiki/Usage-in-game#commands).
+Then execute the command `/streaminteraction connect <live> [identifier]`. To learn more about how the ingame commands work, click [here](https://github.com/DeveloperMxrlin/StreamInteraction/wiki/Usage-in-game#commands).
