@@ -26,7 +26,7 @@ username: DeveloperMxrlin
 Now you need to create events, the hook will listen for. To do such, first create a new section called `events`.
 In there, the next key will be irrelevant so you can call it any way you like. It is suggested to chose a appropiate key name to keep overview.
 
-Now, after opening the `events` section and your own section, specify a _type_ and _listener_. A _type_ is the type of the event it will listen for. Learn more in the [next section](https://github.com/DeveloperMxrlin/StreamInteraction/wiki/File-Hooks#event-types). The _listener_ key contains a string list, with commands. Learn more about that [here](https://github.com/DeveloperMxrlin/StreamInteraction/wiki/Minecraft-Commands).
+Now, after opening the `events` section and your own section, specify a _type_ and _listener_. A _type_ is the type of the event it will listen for. Learn more in the [next section](https://github.com/DeveloperMxrlin/StreamInteraction/wiki/File-Hooks#event-types). The _listener_ key contains a string list, with commands. Learn more about that [here](https://github.com/DeveloperMxrlin/StreamInteraction/wiki/File-Commands).
 
 It could look something like this:
 
@@ -106,7 +106,7 @@ events:
       - "send @a chat &6%user% chatted: %text%"
 ```
 
-This would listen for the event type **COMMENT**, and when it is triggered, it triggers the actions specified in the _listener_ key. In this example it would send everyone in the minecraft server via the chat the message _"%user% chatted: %text"_. Learn more about how the minecraft commands work [here](https://github.com/DeveloperMxrlin/StreamInteraction/wiki/Minecraft-Commands).
+This would listen for the event type **COMMENT**, and when it is triggered, it triggers the actions specified in the _listener_ key. In this example it would send everyone in the minecraft server via the chat the message _"%user% chatted: %text"_. Learn more about how the minecraft commands work [here](https://github.com/DeveloperMxrlin/StreamInteraction/wiki/File-Commands).
 
 ### Event Types
 
