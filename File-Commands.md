@@ -1,4 +1,4 @@
-Minecraft Commands are specified in the [File Hooks](https://github.com/DeveloperMxrlin/StreamInteraction/wiki/File-Hooks) as _event listeners_ and give the interface between the livestream and minecraft. 
+File Commands are specified in the [File Hooks](https://github.com/DeveloperMxrlin/StreamInteraction/wiki/File-Hooks) as _event listeners_ and give the interface between the livestream and minecraft. 
 
 ## Send Command
 
