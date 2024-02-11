@@ -31,4 +31,4 @@ URL with the example VideoID would look something like this:
 
 ## Permissions
 
-Temp
+The command `/stream` and its subcommands are executable with the permission `streaminteraction.use`. This permission is usually granted when you have OP.
