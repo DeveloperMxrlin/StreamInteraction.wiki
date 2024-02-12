@@ -1,7 +1,7 @@
 ## Downloading
 
 Welcome in the wiki, first of all. 
-To be able to download this project, make sure you already purchased it at (spigotMC link).
+To be able to download this project, make sure you already purchased it at [SpigotMC](https://www.spigotmc.org/resources/streaminteraction.115053/).
 
 Afterwards, the plugin should automatically be downloaded and ready to installed.
 
