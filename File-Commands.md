@@ -47,7 +47,7 @@ This commands plays a _<sound\>_ to a _<player\>_.
 * _<player\>_ is an argument that can either consist of a player name, or "@a" to trigger all players on the server, or "@r" to trigger the event to a random player of the server.
 * _<sound\>_ is the type of sound that should be played. See a list [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html).
 
-### Play Command
+### GameMode Command
 
 **Syntax: gamemode <player\> <gamemode\>**
 
